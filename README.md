@@ -590,6 +590,20 @@ Node-based compositing software.
 
 ---
 
+#### [ClearFrame WebM Alpha Checker](https://bgrm.video/en/webm-alpha-checker?utm_source=motion_graphic&utm_medium=community&utm_campaign=alpha_check)
+
+Inspect a rendered WebM overlay before handing it to an editor.
+
+- Check sampled frames for transparent pixels locally
+- Preview against contrasting backgrounds to spot a flattened black matte
+- Sampling does not certify every frame
+
+**License:** Proprietary, free to use without an account
+
+**Platforms:** Web browser
+
+---
+
 ## Learning Resources
 
 ### Official Documentation
